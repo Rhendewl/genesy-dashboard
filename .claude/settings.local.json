@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:3000/auth)",
+      "Bash(curl -s \"http://localhost:3000/_next/static/css/app/layout.css\")",
+      "Bash(open -a \"Google Chrome\" \"http://localhost:3000\")",
+      "Bash(open \"http://localhost:3000\")",
+      "Bash(curl -s http://localhost:3000/auth -o /dev/null -w \"%{http_code}\")",
+      "Bash(node -e \"const r = require\\('recharts'\\); console.log\\('ComposedChart:', !!r.ComposedChart, 'Area:', !!r.Area\\)\")",
+      "Bash(npx tsc *)"
+    ]
+  }
+}
